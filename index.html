@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amaterasu — Tienda online</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="catalogo">
+
+<nav class="nav">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-kanji">天照</span>
+      <span class="brand-word">AMATERASU</span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Catálogo</a>
+      <a class="nav-link" href="carrito.html">Carrito <span class="cart-badge" data-cart-count hidden>0</span></a>
+      <span data-auth-slot style="display:flex;align-items:center;gap:18px;"></span>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <p class="hero-kanji">天照大神</p>
+  <h1>Amaterasu</h1>
+  <p class="tagline">Objetos para iluminar el día a día: decoración, moda y bienestar inspirados en Asia oriental. Nada de comida — solo cosas para quedarse.</p>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Catálogo</span>
+      <h2 style="margin:0;font-size:1.3rem;">Todos los productos</h2>
+    </div>
+
+    <div class="filters">
+      <input type="search" id="search-input" placeholder="Buscar productos…" aria-label="Buscar productos">
+      <div id="category-chips" style="display:flex;gap:10px;flex-wrap:wrap;"></div>
+    </div>
+
+    <div class="product-grid" id="product-grid"></div>
+    <p class="empty-state" id="empty-state" hidden>No encontramos productos con ese criterio. Prueba con otra búsqueda o categoría.</p>
+  </div>
+</main>
+
+<footer class="footer">Prototipo Amaterasu — datos de ejemplo, sin transacciones reales.</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>

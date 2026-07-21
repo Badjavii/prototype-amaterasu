@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel de envíos — Amaterasu</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="logistica">
+
+<nav class="nav">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-kanji">天照</span>
+      <span class="brand-word">AMATERASU</span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Catálogo</a>
+      <a class="nav-link" href="carrito.html">Carrito <span class="cart-badge" data-cart-count hidden>0</span></a>
+      <span data-auth-slot style="display:flex;align-items:center;gap:18px;"></span>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <p class="hero-kanji">配</p>
+  <h1>Panel de envíos</h1>
+  <p>Pedidos listos para despachar, con los datos de envío del cliente.</p>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="panel">
+      <h3>Pedidos</h3>
+      <div style="overflow-x:auto;">
+        <table class="data-table">
+          <thead>
+            <tr><th>Pedido</th><th>Cliente</th><th>Dirección</th><th>Estado</th><th></th></tr>
+          </thead>
+          <tbody id="orders-tbody"></tbody>
+        </table>
+      </div>
+      <p class="empty-state" id="orders-empty" hidden>No hay pedidos registrados todavía.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">Prototipo Amaterasu — datos de ejemplo, sin transacciones reales.</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/logistics.js"></script>
+</body>
+</html>

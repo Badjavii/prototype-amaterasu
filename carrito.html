@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carrito — Amaterasu</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="carrito">
+
+<nav class="nav">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-kanji">天照</span>
+      <span class="brand-word">AMATERASU</span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Catálogo</a>
+      <a class="nav-link" href="carrito.html">Carrito <span class="cart-badge" data-cart-count hidden>0</span></a>
+      <span data-auth-slot style="display:flex;align-items:center;gap:18px;"></span>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <p class="hero-kanji">籠</p>
+  <h1>Tu carrito</h1>
+  <p>Revisa tus productos, elige el método de pago y confirma el pedido.</p>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="two-col" id="cart-layout">
+      <div class="panel" id="cart-items-panel">
+        <h3>Productos</h3>
+        <div id="cart-items"></div>
+        <p class="empty-state" id="cart-empty" hidden>Tu carrito está vacío. <a href="index.html" style="color:var(--gold-deep);">Ir al catálogo</a></p>
+      </div>
+
+      <div class="panel" id="checkout-panel">
+        <h3>Resumen del pedido</h3>
+        <div class="summary-line"><span>Subtotal</span><span id="summary-subtotal">$0.00</span></div>
+        <div class="summary-line"><span>Envío</span><span id="summary-shipping">$0.00</span></div>
+        <div class="summary-line total"><span>Total</span><span id="summary-total">$0.00</span></div>
+
+        <div class="form-row" style="margin-top:18px;">
+          <label for="payment-method">Método de pago</label>
+          <select id="payment-method">
+            <option>Tarjeta de crédito</option>
+            <option>Tarjeta de débito</option>
+            <option>Pago móvil</option>
+            <option>Transferencia bancaria</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="shipping-address">Dirección de envío</label>
+          <input type="text" id="shipping-address" placeholder="Calle, ciudad, referencia">
+        </div>
+
+        <p class="alert alert-error" id="checkout-error" hidden></p>
+
+        <button class="btn btn-gold btn-block" id="confirm-order">Confirmar pedido</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">Prototipo Amaterasu — datos de ejemplo, sin transacciones reales.</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

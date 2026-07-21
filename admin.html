@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel administrativo — Amaterasu</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="admin">
+
+<nav class="nav">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-kanji">天照</span>
+      <span class="brand-word">AMATERASU</span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Catálogo</a>
+      <a class="nav-link" href="carrito.html">Carrito <span class="cart-badge" data-cart-count hidden>0</span></a>
+      <span data-auth-slot style="display:flex;align-items:center;gap:18px;"></span>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <p class="hero-kanji">管</p>
+  <h1>Panel administrativo</h1>
+  <p>Gestión del catálogo: agrega, edita o elimina productos.</p>
+</header>
+
+<main class="section">
+  <div class="container two-col" style="align-items:start;">
+
+    <div class="panel">
+      <h3>Productos publicados</h3>
+      <div style="overflow-x:auto;">
+        <table class="data-table">
+          <thead>
+            <tr><th>Producto</th><th>Categoría</th><th>Precio</th><th></th></tr>
+          </thead>
+          <tbody id="products-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3 id="form-title">Agregar producto</h3>
+      <form id="product-form">
+        <input type="hidden" id="product-id">
+        <div class="form-row">
+          <label for="p-nombre">Nombre</label>
+          <input type="text" id="p-nombre" required>
+        </div>
+        <div class="form-grid">
+          <div class="form-row">
+            <label for="p-categoria">Categoría</label>
+            <input type="text" id="p-categoria" required placeholder="Ej. Decoración">
+          </div>
+          <div class="form-row">
+            <label for="p-precio">Precio (USD)</label>
+            <input type="number" id="p-precio" min="0" step="0.01" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="p-emoji">Ícono (emoji)</label>
+          <input type="text" id="p-emoji" maxlength="4" placeholder="🎁" required>
+        </div>
+        <div class="form-row">
+          <label for="p-descripcion">Descripción</label>
+          <textarea id="p-descripcion" required></textarea>
+        </div>
+        <div style="display:flex;gap:10px;">
+          <button type="submit" class="btn btn-gold" id="submit-btn">Agregar producto</button>
+          <button type="button" class="btn btn-outline" id="cancel-edit" hidden>Cancelar edición</button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">Prototipo Amaterasu — datos de ejemplo, sin transacciones reales.</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

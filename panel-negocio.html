@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel de negocio — Amaterasu</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="panel-negocio">
+
+<nav class="nav">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-kanji">天照</span>
+      <span class="brand-word">AMATERASU</span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Catálogo</a>
+      <a class="nav-link" href="carrito.html">Carrito <span class="cart-badge" data-cart-count hidden>0</span></a>
+      <span data-auth-slot style="display:flex;align-items:center;gap:18px;"></span>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <p class="hero-kanji">商</p>
+  <h1>Panel de negocio</h1>
+  <p>Visibilidad centralizada de pedidos y comportamiento de ventas.</p>
+</header>
+
+<main class="section">
+  <div class="container">
+
+    <div class="stat-grid" id="stat-grid"></div>
+
+    <div class="two-col">
+      <div class="panel">
+        <h3>Ventas por categoría</h3>
+        <div class="bar-chart" id="bar-chart"></div>
+      </div>
+
+      <div class="panel">
+        <h3>Pedidos recientes</h3>
+        <div id="recent-orders"></div>
+        <p class="empty-state" id="orders-empty" hidden>Todavía no se han registrado pedidos.</p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">Prototipo Amaterasu — datos de ejemplo, sin transacciones reales.</footer>
+
+<script src="js/data.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

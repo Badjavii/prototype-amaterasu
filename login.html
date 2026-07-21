@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iniciar sesión — Amaterasu</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+
+<nav class="nav">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-kanji">天照</span>
+      <span class="brand-word">AMATERASU</span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Catálogo</a>
+      <a class="nav-link" href="carrito.html">Carrito <span class="cart-badge" data-cart-count hidden>0</span></a>
+      <span data-auth-slot style="display:flex;align-items:center;gap:18px;"></span>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <p class="hero-kanji">入</p>
+  <h1>Iniciar sesión</h1>
+  <p>Este prototipo usa cuentas de prueba: cada rol ve una parte distinta del sistema.</p>
+</header>
+
+<main class="section">
+  <div class="container" style="max-width:460px;">
+    <div class="panel">
+      <p class="alert alert-error" id="login-error" hidden></p>
+      <form id="login-form">
+        <div class="form-row">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" required autocomplete="username">
+        </div>
+        <div class="form-row">
+          <label for="password">Contraseña</label>
+          <input type="password" id="password" required autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn btn-gold btn-block">Entrar</button>
+      </form>
+
+      <div class="credentials-box">
+        <strong>Cuentas de prueba</strong> (prototipo, sin datos reales):
+        <table>
+          <tr><td>Cliente</td><td>ana@correo.com</td><td>cliente123</td></tr>
+          <tr><td>Administrador de tienda</td><td>admin@amaterasu.com</td><td>admin123</td></tr>
+          <tr><td>Propietario del negocio</td><td>mariangel@amaterasu.com</td><td>negocio123</td></tr>
+          <tr><td>Encargado de logística</td><td>envios@amaterasu.com</td><td>envios123</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">Prototipo Amaterasu — datos de ejemplo, sin transacciones reales.</footer>
+
+<script src="js/data.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
